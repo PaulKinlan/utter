@@ -26,7 +26,7 @@
     "puppeteer-core": "^24.43.1",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3",
-    "vite": "^8.3.6",
+    "vite": "^8.4.4",
     "vitest": "^4.1.12"
   }
 }
